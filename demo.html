@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can I claim this tool saved time? · SoloNerva Apply 14</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#122839;background:#f9f6f0;font:17px/1.48 system-ui,sans-serif}
+main{max-width:1080px;margin:auto;padding:36px min(5%,54px) 30px}
+header,small{font-size:13px;font-weight:650;letter-spacing:.1em;text-transform:uppercase;color:#88501f}
+header{display:flex;align-items:center;gap:15px}
+header::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,#ba864c,#efe7d9)}
+header span+span{order:1}
+h1,h2,blockquote{font:normal 48px/1.12 Georgia,serif;letter-spacing:-.03em;margin:19px 0 26px;text-wrap:balance}
+nav{display:flex;gap:8px;flex-wrap:wrap}
+button{border:1px solid #aeb5b6;background:transparent;color:inherit;border-radius:30px;
+font:600 16px system-ui;padding:9px 18px;min-height:44px;cursor:pointer}
+button:hover{border-color:#13283a;background:#fff}
+button[aria-pressed=true]{color:white;background:#102637;border-color:#102637}
+button:focus-visible{outline:3px solid #995715;outline-offset:3px}
+section{margin-top:24px;display:grid;grid-template-columns:1fr 1.05fr;border:1px solid #ded7ca;
+border-radius:16px;overflow:hidden;background:white;box-shadow:0 12px 30px #51300d09}
+section[hidden]{display:none}
+section div{padding:26px 30px 30px;min-width:0}
+div+div{background:linear-gradient(120deg,#102839,#0c1e2c);color:#fffaf0}
+div+div small{color:#f6cb90}
+h2,blockquote{font-size:31px;line-height:1.2;margin:14px 0 0}
+blockquote{white-space:pre-wrap;overflow-wrap:anywhere}
+p{margin:0}
+main>p{margin-top:18px;font-size:15px;color:#475967;text-wrap:pretty}
+div+div p{color:#e2ebef;margin-top:12px}
+section{min-height:240px}
+@media(max-width:740px){
+main{padding:24px 16px}
+header{font-size:10px;gap:8px}
+small{font-size:12px}
+h1{font-size:clamp(30px,8.75vw,39px);margin:16px 0 21px}
+section{grid-template-columns:1fr;margin-top:20px}
+section div{padding:18px 20px 22px}
+nav{gap:7px}
+button{font-size:14px;padding:8px 12px;min-height:42px}
+h2,blockquote{font-size:25px;margin-top:10px}
+body{font-size:16px}
+main>p{font-size:14px;margin-top:16px}
+
+}
+</style>
+</head>
+<body>
+<main>
+<header><span>SoloNerva Apply 14</span><span>Fictional data</span></header>
+<h1>Can I claim this tool saved time?</h1>
+<nav aria-label="Choose a note"><button type="button" aria-pressed="true" aria-controls="case-0">Order count</button>
+<button type="button" aria-pressed="false" aria-controls="case-1">Timed batch</button>
+<button type="button" aria-pressed="false" aria-controls="case-2">Release diary</button>
+<button type="button" aria-pressed="false" aria-controls="case-3">Draft</button>
+<button type="button" aria-pressed="false" aria-controls="case-4">Old revision</button></nav>
+<article aria-live="polite" aria-atomic="true"><section id="case-0"><div><small>Dispatch log · v2 · paragraph 1</small><blockquote>The tool checks 24 orders per week.</blockquote></div><div><small>Check result</small><h2>Volume only</h2><p>It checks 24 orders a week. To claim time saved, measure the same work before and after.</p></div></section>
+<section id="case-1" hidden><div><small>Timing study · v1 · paragraph 1</small><blockquote>For the same 24 orders, review took 95 minutes before and 60 minutes after.</blockquote></div><div><small>Check result</small><h2>Supported</h2><p>Review took 35 fewer minutes for this batch of 24 orders (95 down to 60).</p></div></section>
+<section id="case-2" hidden><div><small>Release diary · v1</small><blockquote>The team enabled export on Tuesday.</blockquote></div><div><small>Check result</small><h2>Unsupported</h2><p>No comparable timing or order count found.</p></div></section>
+<section id="case-3" hidden><div><small>Trial notes · v1</small><blockquote>Passage withheld</blockquote></div><div><small>Check result</small><h2>Withheld</h2><p>This revision needs approval.</p></div></section>
+<section id="case-4" hidden><div><small>Dispatch log · v1</small><blockquote>Passage withheld</blockquote></div><div><small>Check result</small><h2>Withheld</h2><p>This revision has been replaced.</p></div></section></article>
+<p><strong>Standalone Python example.</strong> The rules check approved notes for a count or a timed comparison. No language model runs here.</p>
+</main>
+<script>
+const buttons = document.querySelectorAll("button");
+for (const button of buttons) {
+  button.onclick = () => {
+    for (const other of buttons) {
+      other.setAttribute("aria-pressed", String(button === other));
+      document.getElementById(other.getAttribute("aria-controls")).hidden = button !== other;
+    }
+  };
+}
+</script>
+</body>
+</html>

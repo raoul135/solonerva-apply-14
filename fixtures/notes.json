@@ -1,0 +1,12 @@
+[
+  {"key": "volume", "file": "Dispatch log", "version": 2, "current": 2, "approved": true,
+   "passage": "The tool checks 24 orders per week."},
+  {"key": "timed", "file": "Timing study", "version": 1, "current": 1, "approved": true,
+   "passage": "For the same 24 orders, review took 95 minutes before and 60 minutes after."},
+  {"key": "unrelated", "file": "Release diary", "version": 1, "current": 1, "approved": true,
+   "passage": "The team enabled export on Tuesday."},
+  {"key": "draft", "file": "Trial notes", "version": 1, "current": 1, "approved": false,
+   "passage": "For the same 24 orders, review took 90 minutes before and 45 minutes after."},
+  {"key": "superseded", "file": "Dispatch log", "version": 1, "current": 2, "approved": true,
+   "passage": "For the same 24 orders, review took 120 minutes before and 30 minutes after."}
+]
