@@ -2,6 +2,8 @@
 
 # SoloNerva Apply 14
 
+**[Advanced demo · When two passages make one answer.](https://raoul.pages.dev/solonerva-apply#advanced)** · [Recorded measurements](measurement.json)
+
 **[Can I claim this tool saved time?](https://raoul.pages.dev/solonerva-apply#experiment)**
 
 “The tool checks 24 orders per week.” That tells me how much work gets done. How long did it take? This standalone Python example checks what a fictional note can support.
@@ -10,6 +12,22 @@
   <source media="(max-width: 600px)" srcset="assets/example-phone.png">
   <img src="assets/example.png" alt="The running Python example cites Dispatch log version 2, accepts the weekly volume and requests comparable measurements.">
 </picture>
+
+## Field test
+
+Complete replies rose from 12/23 to 23/23 on one CV. Both versions withheld all three unsupported claims and found a target in 26/28 search checks.
+
+I linked headings to nearby evidence and checked the project, document revision and approval before assembling an answer. Twenty replies came directly from verified excerpts.
+
+The exercise tries the same sentence under a different heading, document, revision and approval. It uses pre-labelled passages. It does not rerun document extraction or model inference.
+
+Run the focused checks from the repository root with Python 3.12.
+
+```sh
+python -m unittest discover -s tests -p test_advanced_case.py -v
+```
+
+[Read the checks](tests/test_advanced_case.py) · [Scope and limitations](measurement.json)
 
 ## Try a better source
 
